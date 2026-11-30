@@ -1,40 +1,40 @@
 {
   "schemaVersion": 1,
-  "reviewedAt": "2026-11-23T18:27:27.638Z",
+  "reviewedAt": "2026-11-30T19:28:54.303Z",
   "reviews": {
     "commercial": {
-      "attemptedAt": "2026-11-23T18:27:27.638Z",
-      "successfulAt": "2026-11-23T18:27:27.638Z",
+      "attemptedAt": "2026-11-30T19:28:54.303Z",
+      "successfulAt": "2026-11-30T19:28:54.303Z",
       "checked": 37,
       "state": "partial"
     },
     "licensing": {
-      "attemptedAt": "2026-11-23T18:27:27.638Z",
-      "successfulAt": "2026-11-23T18:27:27.638Z",
+      "attemptedAt": "2026-11-30T19:28:54.303Z",
+      "successfulAt": "2026-11-30T19:28:54.303Z",
       "checked": 7,
       "state": "partial"
     },
     "compatibility": {
-      "attemptedAt": "2026-11-23T18:27:27.638Z",
-      "successfulAt": "2026-11-23T18:27:27.638Z",
+      "attemptedAt": "2026-11-30T19:28:54.303Z",
+      "successfulAt": "2026-11-30T19:28:54.303Z",
       "checked": 746,
       "state": "partial"
     },
     "ptu": {
-      "attemptedAt": "2026-11-23T18:27:27.638Z",
-      "successfulAt": "2026-11-23T18:27:27.638Z",
+      "attemptedAt": "2026-11-30T19:28:54.303Z",
+      "successfulAt": "2026-11-30T19:28:54.303Z",
       "checked": 56,
       "state": "checked"
     },
     "lifecycle": {
-      "attemptedAt": "2026-11-23T18:27:27.638Z",
-      "successfulAt": "2026-11-23T18:27:27.638Z",
+      "attemptedAt": "2026-11-30T19:28:54.303Z",
+      "successfulAt": "2026-11-30T19:28:54.303Z",
       "checked": 109,
       "state": "checked"
     },
     "reservations": {
-      "attemptedAt": "2026-11-23T18:27:27.638Z",
-      "successfulAt": "2026-11-23T18:27:27.638Z",
+      "attemptedAt": "2026-11-30T19:28:54.303Z",
+      "successfulAt": "2026-11-30T19:28:54.303Z",
       "checked": 2,
       "state": "checked"
     }
@@ -44,279 +44,279 @@
       "url": "https://www.microsoft.com/en-gb/copilot/pricing/business",
       "group": "commercial",
       "state": "retrieved",
-      "checkedAt": "2026-11-23T18:27:27.638Z",
-      "digest": "5b3e749f52086fb6666e38d5b47c41b6580697964ec1afa369050057ee7d2002"
+      "checkedAt": "2026-11-30T19:28:54.303Z",
+      "digest": "49ce95e090851c38673acd1f79c960179d46ed2b082421a5c5124d6d9870c853"
     },
     {
       "url": "https://www.microsoft.com/en-gb/microsoft-365-copilot/microsoft-copilot-studio",
       "group": "commercial",
       "state": "retrieved",
-      "checkedAt": "2026-11-23T18:27:27.638Z",
-      "digest": "77064617a47148d8e2e78d4b5ed83ee512c61625de33b91930ca6daaae797c01"
+      "checkedAt": "2026-11-30T19:28:54.303Z",
+      "digest": "5ef089b43ce37548819c8383e4ae125cdde56fe5fc7102b322ac15157c78e47b"
     },
     {
       "url": "https://www.microsoft.com/en-gb/microsoft-365/business/microsoft-365-business-premium",
       "group": "commercial",
       "state": "retrieved",
-      "checkedAt": "2026-11-23T18:27:27.638Z",
-      "digest": "cdd0fc3d3e1e9844229bf078ca1f6190b398c0079bcc559a3ec9adfe61eb4165"
+      "checkedAt": "2026-11-30T19:28:54.303Z",
+      "digest": "6c4f9b56b2e40c568b5bc60901ebc08b46e77feba4ff3f414ce349cde9ca2c37"
     },
     {
       "url": "https://www.microsoft.com/en-gb/microsoft-365/business/microsoft-365-business-standard",
       "group": "commercial",
       "state": "retrieved",
-      "checkedAt": "2026-11-23T18:27:27.638Z",
-      "digest": "65184dd2636be05837a7850cda978fb030465d93a22cedf57af3881437df21a6"
+      "checkedAt": "2026-11-30T19:28:54.303Z",
+      "digest": "55c1e64ce57311c2eb67d953e1cf32d6d1be1b4e483519baf11c1888aa08df69"
     },
     {
       "url": "https://www.microsoft.com/en-gb/microsoft-365/business/microsoft-365-plans-and-pricing",
       "group": "commercial",
       "state": "retrieved",
-      "checkedAt": "2026-11-23T18:27:27.638Z",
-      "digest": "f1886349ff14dcd5df3ed4a3e9fc7108e0b95801b89710ff73ee276b5247ee85"
+      "checkedAt": "2026-11-30T19:28:54.303Z",
+      "digest": "43816d30b099c8a72f045a58a40478e5a497be492473591efb44d6c51960bea5"
     },
     {
       "url": "https://www.microsoft.com/en-gb/microsoft-365/enterprise/frontline-plans-and-pricing",
       "group": "commercial",
       "state": "retrieved",
-      "checkedAt": "2026-11-23T18:27:27.638Z",
-      "digest": "d63cc13556686b67360700161feca295d0511ab3561b99e3e1fcb6e345d11448"
+      "checkedAt": "2026-11-30T19:28:54.303Z",
+      "digest": "34a46e9e97d6601d2a959b8e45d9c58bbbf4d56f07d9757171d8dad08c5c7736"
     },
     {
       "url": "https://www.microsoft.com/en-gb/microsoft-365/enterprise/microsoft-365-plans-and-pricing",
       "group": "commercial",
       "state": "retrieved",
-      "checkedAt": "2026-11-23T18:27:27.638Z",
-      "digest": "80bb0b4dfb98e6db6b9f2459c18ef53fa65e93ace9732dde915107caca85fb25"
+      "checkedAt": "2026-11-30T19:28:54.303Z",
+      "digest": "7c5f5c641de1d7635efacb0dd32b5ea078ac93ea922af0f4d15a6755a46b832d"
     },
     {
       "url": "https://www.microsoft.com/en-gb/microsoft-365/enterprise/office-365-plans-and-pricing",
       "group": "commercial",
       "state": "retrieved",
-      "checkedAt": "2026-11-23T18:27:27.638Z",
-      "digest": "c385e788e66215218a92f177d867298d15c40eeb46d827cdb1ffe4dec8896abf"
+      "checkedAt": "2026-11-30T19:28:54.303Z",
+      "digest": "f164f63b608cce7c2ec9c58eecca2b968ca81282497d2e229fadf6e35ba3e2c7"
     },
     {
       "url": "https://www.microsoft.com/en-gb/microsoft-agent-365",
       "group": "commercial",
       "state": "retrieved",
-      "checkedAt": "2026-11-23T18:27:27.638Z",
-      "digest": "a6efc35ef49100009b8056b5aea39fb7929915403a90891084fb180b82ece64e"
+      "checkedAt": "2026-11-30T19:28:54.303Z",
+      "digest": "8cf774b8cce63c28724f42786cbfe750361a879dd72d5231ab2b7fcc966879f9"
     },
     {
       "url": "https://www.microsoft.com/en-gb/microsoft-teams/compare-microsoft-teams-business-options",
       "group": "commercial",
       "state": "retrieved",
-      "checkedAt": "2026-11-23T18:27:27.638Z",
-      "digest": "b8fbed4cf023c37e849f4cdf6d4fab03517ca41f45bc01dfe22dec1a3ce933d5"
+      "checkedAt": "2026-11-30T19:28:54.303Z",
+      "digest": "ca69915cb0b968ac4344672b73d0f95dd1fc9f675e4ed01e744b92c383f66b25"
     },
     {
       "url": "https://www.microsoft.com/en-gb/security/business/endpoint-security/microsoft-defender-endpoint",
       "group": "commercial",
       "state": "retrieved",
-      "checkedAt": "2026-11-23T18:27:27.638Z",
-      "digest": "c65c1ccd6f63a0cca101eda4f70139ffafd1dbb4aeb69fb109935f0b0684ec38"
+      "checkedAt": "2026-11-30T19:28:54.303Z",
+      "digest": "245c3adb67e247b6b3f4f6603bd3389c77fc169c89c796f42fef8d70a8ebaf4c"
     },
     {
       "url": "https://www.microsoft.com/en-gb/security/business/identity-access/microsoft-defender-identity",
       "group": "commercial",
       "state": "unavailable",
-      "checkedAt": "2026-11-23T18:27:27.638Z"
+      "checkedAt": "2026-11-30T19:28:54.303Z"
     },
     {
       "url": "https://www.microsoft.com/en-gb/security/business/microsoft-purview",
       "group": "commercial",
       "state": "retrieved",
-      "checkedAt": "2026-11-23T18:27:27.638Z",
-      "digest": "8a57c4813b002dac4cdbd42683c63188c0d07ce4f33055c546819efe01e29ca8"
+      "checkedAt": "2026-11-30T19:28:54.303Z",
+      "digest": "2868b847052c38dd7a2323bfe26c9bbf4ca352d82c0be118c2812c17b19a233e"
     },
     {
       "url": "https://www.microsoft.com/en-gb/security/business/siem-and-xdr/microsoft-defender-cloud-apps",
       "group": "commercial",
       "state": "retrieved",
-      "checkedAt": "2026-11-23T18:27:27.638Z",
-      "digest": "31683eb26dd540b05417a4eb2674e3db9224fad6921ab8ad97ee670a0c495939"
+      "checkedAt": "2026-11-30T19:28:54.303Z",
+      "digest": "26dc59dc49c7a2271781dba7e1609cceeea791c300ed7b03af239df1eed291fc"
     },
     {
       "url": "https://www.microsoft.com/en-gb/security/business/siem-and-xdr/microsoft-defender-office-365",
       "group": "commercial",
       "state": "retrieved",
-      "checkedAt": "2026-11-23T18:27:27.638Z",
-      "digest": "cc3095036bdece340ed6e5cf9dda79dd09b67c8204066270a8e076a0a6cb1547"
+      "checkedAt": "2026-11-30T19:28:54.303Z",
+      "digest": "b8c7b4d03b5835096e45108b0b9e551183c0f94b903f6ceb4f6105c7c30ab9df"
     },
     {
       "url": "https://www.microsoft.com/en-gb/security/microsoft-entra-pricing",
       "group": "commercial",
       "state": "retrieved",
-      "checkedAt": "2026-11-23T18:27:27.638Z",
-      "digest": "a93ca6da0ce02fbfaa89c003ca297b8a8134e5ceedf99a909f9e9c96fd1ef44f"
+      "checkedAt": "2026-11-30T19:28:54.303Z",
+      "digest": "056933b966a8bc99f796248c2e89a6bff8057c9b6cf88cb86cbf7bd50898f9ea"
     },
     {
       "url": "https://learn.microsoft.com/en-us/azure/foundry-classic/agents/concepts/model-region-support",
       "group": "compatibility",
       "state": "retrieved",
-      "checkedAt": "2026-11-23T18:27:27.638Z",
-      "digest": "84b94b00cdc2866d426bac61f116f396c4a8d34f44a6fcf942181e73977b7a59"
+      "checkedAt": "2026-11-30T19:28:54.303Z",
+      "digest": "9f2b12ab8598f86f0460c0ad24a35c5b53d12318ce41f5fb4c9db98764f3824d"
     },
     {
       "url": "https://learn.microsoft.com/en-us/azure/foundry-classic/agents/how-to/tools-classic/azure-ai-search",
       "group": "compatibility",
       "state": "retrieved",
-      "checkedAt": "2026-11-23T18:27:27.638Z",
-      "digest": "752f598c421b40c64e55349726e285f98836d7c5d8d06d58daecb1f0477daf87"
+      "checkedAt": "2026-11-30T19:28:54.303Z",
+      "digest": "f29eb268e0964e5df3ad2c46e2ad29b66df5a800068dfd84187be396a14b8949"
     },
     {
       "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/connected-models",
       "group": "compatibility",
       "state": "retrieved",
-      "checkedAt": "2026-11-23T18:27:27.638Z",
-      "digest": "7c86aaf8e219b0e2bfd2d161b1491811f27b368ed4bcaeddd8740d4024a28224"
+      "checkedAt": "2026-11-30T19:28:54.303Z",
+      "digest": "db6ca9214cd394560b8bf8d930f832fa82cec9b8a76693f712b64c5a44b7a7b2"
     },
     {
       "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/ai-search",
       "group": "compatibility",
       "state": "retrieved",
-      "checkedAt": "2026-11-23T18:27:27.638Z",
-      "digest": "d71ab9f430598ac206455280b7b370cc89cca1393e5de98ac9e3804fa04579d4"
+      "checkedAt": "2026-11-30T19:28:54.303Z",
+      "digest": "4d9bb0c27a385f9fb2536cfb9eef1646f22eb81341c9da6a6e9a267cc0c42756"
     },
     {
       "url": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "group": "compatibility",
       "state": "retrieved",
-      "checkedAt": "2026-11-23T18:27:27.638Z",
-      "digest": "f71fde63110e9c9f46cce6d2cb2d385f10491ea72d6b9f35294b21a5a6e6028c"
+      "checkedAt": "2026-11-30T19:28:54.303Z",
+      "digest": "492c3fcb8c1865ca675da51a6ec1a20f5f8fd2d717696ef961d9f64600eb0f8b"
     },
     {
       "url": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
       "group": "compatibility",
       "state": "retrieved",
-      "checkedAt": "2026-11-23T18:27:27.638Z",
-      "digest": "acc5e6a8db457398d7e27b4f7a461ba51b5e115bd2b88d359baace4a686bac44"
+      "checkedAt": "2026-11-30T19:28:54.303Z",
+      "digest": "8dcf5eaef731a6dfe32b5c411b9c9bbd955754009682729d8ffff0f35f8ea6a1"
     },
     {
       "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/provisioned-throughput",
       "group": "compatibility",
       "state": "retrieved",
-      "checkedAt": "2026-11-23T18:27:27.638Z",
-      "digest": "615dad37a69598d147c2b12759077fa87580487822d30f9507c23c8b10d78df5"
+      "checkedAt": "2026-11-30T19:28:54.303Z",
+      "digest": "4a8b0ca6c267d6935a8de92e49249c2fb474de53297fa5ac273bbb5f357c92f8"
     },
     {
       "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/bring-your-own-model-prompts",
       "group": "compatibility",
       "state": "retrieved",
-      "checkedAt": "2026-11-23T18:27:27.638Z",
-      "digest": "d43ed8c96a0ae12a744dce1c6a6f29128b2ded6c6712ee10dc4e4693c4427490"
+      "checkedAt": "2026-11-30T19:28:54.303Z",
+      "digest": "bb18605db15cb07b72ead3d7e4bef4749f72c61967284c2d12e377ad22829f9d"
     },
     {
       "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-messages-management",
       "group": "compatibility",
       "state": "retrieved",
-      "checkedAt": "2026-11-23T18:27:27.638Z",
-      "digest": "49430ddb96cbebf632bbe0e2ecf206992912902eecf6aac43d66d53ac64534e7"
+      "checkedAt": "2026-11-30T19:28:54.303Z",
+      "digest": "0599a6c7861f8a4e66c4d7bc19a9ffe44d93a29218beb87d66df654c80a39454"
     },
     {
       "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-license-options",
       "group": "licensing",
       "state": "retrieved",
-      "checkedAt": "2026-11-23T18:27:27.638Z",
-      "digest": "47900de5574544a15629227253710fddb35adf17a13fcffccfca1ecf63e26d88"
+      "checkedAt": "2026-11-30T19:28:54.303Z",
+      "digest": "2baaf6b798d9c37aa8580f681dd834d9efb520cc07142ca0b17d829b3a1198c6"
     },
     {
       "url": "https://learn.microsoft.com/en-us/defender-xdr/prerequisites",
       "group": "licensing",
       "state": "retrieved",
-      "checkedAt": "2026-11-23T18:27:27.638Z",
-      "digest": "64f06385b654c6a104527588f58491a1ba5d1dfd02eace8618f182de67ee3c67"
+      "checkedAt": "2026-11-30T19:28:54.303Z",
+      "digest": "2a1ae105f9cb749b65ed77d7f6b5bed4810e33fef4aa3ea46968d5c3a5ff6de2"
     },
     {
       "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-messages-management",
       "group": "licensing",
       "state": "retrieved",
-      "checkedAt": "2026-11-23T18:27:27.638Z",
-      "digest": "49430ddb96cbebf632bbe0e2ecf206992912902eecf6aac43d66d53ac64534e7"
+      "checkedAt": "2026-11-30T19:28:54.303Z",
+      "digest": "0599a6c7861f8a4e66c4d7bc19a9ffe44d93a29218beb87d66df654c80a39454"
     },
     {
       "url": "https://learn.microsoft.com/en-us/purview/ediscovery-assign-permissions",
       "group": "licensing",
       "state": "retrieved",
-      "checkedAt": "2026-11-23T18:27:27.638Z",
-      "digest": "d79193136ae844163ddb432c053ffa2b255fdd07b638290b3d5ae43715f7a474"
+      "checkedAt": "2026-11-30T19:28:54.303Z",
+      "digest": "b3d0eb6a5a1303dd86ee7f21e586b8791a9d4103c56f0ace1868dc05e0251d90"
     },
     {
       "url": "https://www.microsoft.com/en-gb/microsoft-365/enterprise/microsoft-365-plans-and-pricing",
       "group": "licensing",
       "state": "retrieved",
-      "checkedAt": "2026-11-23T18:27:27.638Z",
-      "digest": "80bb0b4dfb98e6db6b9f2459c18ef53fa65e93ace9732dde915107caca85fb25"
+      "checkedAt": "2026-11-30T19:28:54.303Z",
+      "digest": "7c5f5c641de1d7635efacb0dd32b5ea078ac93ea922af0f4d15a6755a46b832d"
     },
     {
       "url": "https://www.microsoft.com/en-gb/microsoft-agent-365",
       "group": "licensing",
       "state": "retrieved",
-      "checkedAt": "2026-11-23T18:27:27.638Z",
-      "digest": "a6efc35ef49100009b8056b5aea39fb7929915403a90891084fb180b82ece64e"
+      "checkedAt": "2026-11-30T19:28:54.303Z",
+      "digest": "8cf774b8cce63c28724f42786cbfe750361a879dd72d5231ab2b7fcc966879f9"
     },
     {
       "url": "https://www.microsoft.com/en-gb/security/business/siem-and-xdr/microsoft-defender-cloud-apps",
       "group": "licensing",
       "state": "retrieved",
-      "checkedAt": "2026-11-23T18:27:27.638Z",
-      "digest": "31683eb26dd540b05417a4eb2674e3db9224fad6921ab8ad97ee670a0c495939"
+      "checkedAt": "2026-11-30T19:28:54.303Z",
+      "digest": "26dc59dc49c7a2271781dba7e1609cceeea791c300ed7b03af239df1eed291fc"
     },
     {
       "url": "https://www.microsoft.com/en-gb/security/business/siem-and-xdr/microsoft-defender-office-365",
       "group": "licensing",
       "state": "retrieved",
-      "checkedAt": "2026-11-23T18:27:27.638Z",
-      "digest": "cc3095036bdece340ed6e5cf9dda79dd09b67c8204066270a8e076a0a6cb1547"
+      "checkedAt": "2026-11-30T19:28:54.303Z",
+      "digest": "b8c7b4d03b5835096e45108b0b9e551183c0f94b903f6ceb4f6105c7c30ab9df"
     },
     {
       "url": "https://www.microsoft.com/en-gb/security/microsoft-entra-pricing",
       "group": "licensing",
       "state": "retrieved",
-      "checkedAt": "2026-11-23T18:27:27.638Z",
-      "digest": "a93ca6da0ce02fbfaa89c003ca297b8a8134e5ceedf99a909f9e9c96fd1ef44f"
+      "checkedAt": "2026-11-30T19:28:54.303Z",
+      "digest": "056933b966a8bc99f796248c2e89a6bff8057c9b6cf88cb86cbf7bd50898f9ea"
     },
     {
       "url": "https://www.microsoft.com/licensing/terms",
       "group": "licensing",
       "state": "retrieved",
-      "checkedAt": "2026-11-23T18:27:27.638Z",
-      "digest": "8b3b0b6db640141bebe5ad72ca9642f8f89a4a79165bc594c25b4c18523ec385"
+      "checkedAt": "2026-11-30T19:28:54.303Z",
+      "digest": "ca2c97b114c97d505e240d65246f17dfbcc06b4a4580fb95475d2bb094bfc754"
     },
     {
       "url": "https://www.microsoft.com/licensing/terms/productoffering/Microsoft365/MCA",
       "group": "licensing",
       "state": "retrieved",
-      "checkedAt": "2026-11-23T18:27:27.638Z",
+      "checkedAt": "2026-11-30T19:28:54.303Z",
       "digest": "f7c385df7a66a1a6694af00ccc45e22afdcb887908a06d21b7cd30d696e5385f"
     },
     {
       "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
       "group": "lifecycle",
       "state": "retrieved",
-      "checkedAt": "2026-11-23T18:27:27.638Z",
-      "digest": "986210bb0b58357f26bf6278ccc37abd297eefa8a4b370cade9f6aa7f73ec1dc"
+      "checkedAt": "2026-11-30T19:28:54.303Z",
+      "digest": "059384f9c0327f2718dc6492743919ef6758d7460b5974c2ca5276620f412a18"
     },
     {
       "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/provisioned-throughput-sizing",
       "group": "ptu",
       "state": "retrieved",
-      "checkedAt": "2026-11-23T18:27:27.638Z",
-      "digest": "9b5ff838e562334852e98ae7f31888235eda9dc59a51d0a4b8d607d68ff2b8cc"
+      "checkedAt": "2026-11-30T19:28:54.303Z",
+      "digest": "46dc03063575a45de354c595975d0c9a2f1d26ff0c3b54473c2fe3f9338ca0b2"
     },
     {
       "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/provisioned-throughput-billing",
       "group": "reservations",
       "state": "retrieved",
-      "checkedAt": "2026-11-23T18:27:27.638Z",
-      "digest": "49971445e0ff64b89a780d5aae4e162b65a0af3dce0be37bad3ece9d76a58e12"
+      "checkedAt": "2026-11-30T19:28:54.303Z",
+      "digest": "2eeee7658d55941e60e0806ca48e3d783dbe97442b559a616d1624a159976cc5"
     },
     {
       "url": "https://prices.azure.com/api/retail/prices?api-version=2023-01-01-preview&currencyCode=%27GBP%27&%24filter=priceType+eq+%27Reservation%27+and+productName+eq+%27Azure+OpenAI%27",
       "group": "reservations",
       "state": "retrieved",
-      "checkedAt": "2026-11-23T18:27:27.638Z"
+      "checkedAt": "2026-11-30T19:28:54.303Z"
     }
   ],
   "changes": [],
@@ -328,7 +328,7 @@
       "detail": "No exact standard GBP offer with the expected unit, term and VAT treatment was established.",
       "source": "https://www.microsoft.com/en-gb/microsoft-365-copilot/microsoft-copilot-studio#Pricing",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "commercial",
@@ -337,7 +337,7 @@
       "detail": "No exact standard GBP offer with the expected unit, term and VAT treatment was established.",
       "source": "https://www.microsoft.com/en-gb/security/business/siem-and-xdr/microsoft-defender-cloud-apps",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "commercial",
@@ -346,7 +346,7 @@
       "detail": "No exact standard GBP offer with the expected unit, term and VAT treatment was established.",
       "source": "https://www.microsoft.com/en-gb/security/business/endpoint-security/microsoft-defender-endpoint",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "commercial",
@@ -355,7 +355,7 @@
       "detail": "No exact standard GBP offer with the expected unit, term and VAT treatment was established.",
       "source": "https://www.microsoft.com/en-gb/security/business/endpoint-security/microsoft-defender-endpoint",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "commercial",
@@ -364,7 +364,7 @@
       "detail": "Source retrieval failed (HTTP 404).",
       "source": "https://www.microsoft.com/en-gb/security/business/identity-access/microsoft-defender-identity",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "commercial",
@@ -373,7 +373,7 @@
       "detail": "No exact standard GBP offer with the expected unit, term and VAT treatment was established.",
       "source": "https://www.microsoft.com/en-gb/microsoft-365/enterprise/office-365-plans-and-pricing",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "commercial",
@@ -382,7 +382,7 @@
       "detail": "No exact standard GBP offer with the expected unit, term and VAT treatment was established.",
       "source": "https://www.microsoft.com/en-gb/security/business/microsoft-purview",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -391,7 +391,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -400,7 +400,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -409,7 +409,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -418,7 +418,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -427,7 +427,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -436,7 +436,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -445,7 +445,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -454,7 +454,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -463,7 +463,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -472,7 +472,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -481,7 +481,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -490,7 +490,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -499,7 +499,7 @@
       "detail": "The exact rule was not re-established by the approved scoped source check.",
       "source": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/bring-your-own-model-prompts",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -508,7 +508,7 @@
       "detail": "The exact rule was not re-established by the approved scoped source check.",
       "source": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/bring-your-own-model-prompts",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -517,7 +517,7 @@
       "detail": "The exact rule was not re-established by the approved scoped source check.",
       "source": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/bring-your-own-model-prompts",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -526,7 +526,7 @@
       "detail": "The exact rule was not re-established by the approved scoped source check.",
       "source": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/bring-your-own-model-prompts",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -535,7 +535,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -544,7 +544,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -553,7 +553,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -562,7 +562,7 @@
       "detail": "The exact model, version, deployment SKU and region were not established in the current source.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability#data-zone-standard",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -571,7 +571,7 @@
       "detail": "The exact model, version, deployment SKU and region were not established in the current source.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability#data-zone-standard",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -580,7 +580,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -589,7 +589,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -598,7 +598,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -607,7 +607,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -616,7 +616,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -625,7 +625,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -634,7 +634,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -643,7 +643,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -652,7 +652,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -661,7 +661,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -670,7 +670,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -679,7 +679,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -688,7 +688,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -697,7 +697,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -706,7 +706,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -715,7 +715,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -724,7 +724,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -733,7 +733,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -742,7 +742,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -751,7 +751,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -760,7 +760,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -769,7 +769,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -778,7 +778,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -787,7 +787,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -796,7 +796,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -805,7 +805,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -814,7 +814,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -823,7 +823,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -832,7 +832,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -841,7 +841,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -850,7 +850,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -859,7 +859,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -868,7 +868,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -877,7 +877,7 @@
       "detail": "The exact rule was not re-established by the approved scoped source check.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry-classic/agents/concepts/model-region-support",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -886,7 +886,7 @@
       "detail": "The exact rule was not re-established by the approved scoped source check.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/connected-models",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -895,7 +895,7 @@
       "detail": "Current structured source did not establish every capability in the previous claim.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -904,7 +904,7 @@
       "detail": "Current structured source did not establish every capability in the previous claim.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -913,7 +913,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -922,7 +922,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -931,7 +931,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -940,7 +940,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -949,7 +949,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -958,7 +958,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -967,7 +967,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -976,7 +976,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -985,7 +985,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -994,7 +994,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1003,7 +1003,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1012,7 +1012,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1021,7 +1021,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1030,7 +1030,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1039,7 +1039,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1048,7 +1048,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1057,7 +1057,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1066,7 +1066,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1075,7 +1075,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1084,7 +1084,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1093,7 +1093,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1102,7 +1102,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1111,7 +1111,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1120,7 +1120,7 @@
       "detail": "Current structured source did not establish every capability in the previous claim.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1129,7 +1129,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1138,7 +1138,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1147,7 +1147,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1156,7 +1156,7 @@
       "detail": "Current structured source did not establish every capability in the previous claim.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1165,7 +1165,7 @@
       "detail": "Current structured source did not establish every capability in the previous claim.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1174,7 +1174,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1183,7 +1183,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1192,7 +1192,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1201,7 +1201,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1210,7 +1210,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1219,7 +1219,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1228,7 +1228,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1237,7 +1237,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1246,7 +1246,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1255,7 +1255,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1264,7 +1264,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1273,7 +1273,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1282,7 +1282,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1291,7 +1291,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1300,7 +1300,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1309,7 +1309,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1318,7 +1318,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1327,7 +1327,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1336,7 +1336,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1345,7 +1345,7 @@
       "detail": "Current structured source did not establish every capability in the previous claim.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1354,7 +1354,7 @@
       "detail": "Current structured source did not establish every capability in the previous claim.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1363,7 +1363,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1372,7 +1372,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1381,7 +1381,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1390,7 +1390,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1399,7 +1399,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1408,7 +1408,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1417,7 +1417,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1426,7 +1426,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1435,7 +1435,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1444,7 +1444,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1453,7 +1453,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1462,7 +1462,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1471,7 +1471,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1480,7 +1480,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1489,7 +1489,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1498,7 +1498,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1507,7 +1507,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1516,7 +1516,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1525,7 +1525,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1534,7 +1534,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1543,7 +1543,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1552,7 +1552,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1561,7 +1561,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1570,7 +1570,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1579,7 +1579,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1588,7 +1588,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1597,7 +1597,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1606,7 +1606,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1615,7 +1615,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1624,7 +1624,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1633,7 +1633,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1642,7 +1642,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1651,7 +1651,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1660,7 +1660,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1669,7 +1669,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1678,7 +1678,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1687,7 +1687,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1696,7 +1696,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1705,7 +1705,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1714,7 +1714,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1723,7 +1723,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1732,7 +1732,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1741,7 +1741,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1750,7 +1750,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1759,7 +1759,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1768,7 +1768,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1777,7 +1777,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1786,7 +1786,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1795,7 +1795,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1804,7 +1804,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1813,7 +1813,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1822,7 +1822,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1831,7 +1831,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1840,7 +1840,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1849,7 +1849,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1858,7 +1858,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1867,7 +1867,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1876,7 +1876,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1885,7 +1885,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1894,7 +1894,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1903,7 +1903,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1912,7 +1912,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1921,7 +1921,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1930,7 +1930,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1939,7 +1939,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1948,7 +1948,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1957,7 +1957,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1966,7 +1966,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1975,7 +1975,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1984,7 +1984,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -1993,7 +1993,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2002,7 +2002,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2011,7 +2011,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2020,7 +2020,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2029,7 +2029,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2038,7 +2038,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2047,7 +2047,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2056,7 +2056,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2065,7 +2065,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2074,7 +2074,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2083,7 +2083,7 @@
       "detail": "Current structured source did not establish every capability in the previous claim.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2092,7 +2092,7 @@
       "detail": "Current structured source did not establish every capability in the previous claim.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2101,7 +2101,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2110,7 +2110,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2119,7 +2119,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2128,7 +2128,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2137,7 +2137,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2146,7 +2146,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2155,7 +2155,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2164,7 +2164,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2173,7 +2173,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2182,7 +2182,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2191,7 +2191,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2200,7 +2200,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2209,7 +2209,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2218,7 +2218,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2227,7 +2227,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2236,7 +2236,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2245,7 +2245,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2254,7 +2254,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2263,7 +2263,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2272,7 +2272,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2281,7 +2281,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2290,7 +2290,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2299,7 +2299,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2308,7 +2308,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2317,7 +2317,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2326,7 +2326,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2335,7 +2335,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2344,7 +2344,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2353,7 +2353,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2362,7 +2362,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2371,7 +2371,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2380,7 +2380,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2389,7 +2389,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2398,7 +2398,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2407,7 +2407,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2416,7 +2416,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2425,7 +2425,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2434,7 +2434,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2443,7 +2443,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2452,7 +2452,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2461,7 +2461,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2470,7 +2470,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2479,7 +2479,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2488,7 +2488,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2497,7 +2497,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2506,7 +2506,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2515,7 +2515,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2524,7 +2524,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2533,7 +2533,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2542,7 +2542,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2551,7 +2551,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2560,7 +2560,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2569,7 +2569,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2578,34 +2578,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
-    },
-    {
-      "group": "compatibility",
-      "id": "mai-image-2.5-flash|2026-06-02|globalstandard|westeurope",
-      "kind": "unmapped",
-      "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
-      "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
-      "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
-    },
-    {
-      "group": "compatibility",
-      "id": "mai-image-2.5-pro|2026-06-19|globalstandard|westeurope",
-      "kind": "unmapped",
-      "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
-      "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
-      "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
-    },
-    {
-      "group": "compatibility",
-      "id": "mai-image-2.5|2026-06-02|globalstandard|westeurope",
-      "kind": "unmapped",
-      "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
-      "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
-      "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2614,7 +2587,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2623,7 +2596,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2632,7 +2605,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2641,7 +2614,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2650,7 +2623,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2659,7 +2632,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2668,7 +2641,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2677,7 +2650,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2686,7 +2659,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2695,7 +2668,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2704,7 +2677,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2713,7 +2686,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2722,7 +2695,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2731,7 +2704,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2740,7 +2713,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2749,7 +2722,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2758,7 +2731,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2767,7 +2740,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2776,7 +2749,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2785,7 +2758,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2794,7 +2767,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2803,7 +2776,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2812,7 +2785,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2821,7 +2794,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2830,7 +2803,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2839,7 +2812,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2848,7 +2821,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2857,7 +2830,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2866,7 +2839,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2875,7 +2848,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2884,7 +2857,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2893,7 +2866,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2902,7 +2875,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2911,7 +2884,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2920,7 +2893,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2929,7 +2902,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2938,7 +2911,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2947,7 +2920,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2956,7 +2929,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2965,7 +2938,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2974,7 +2947,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2983,7 +2956,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -2992,7 +2965,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -3001,7 +2974,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -3010,7 +2983,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -3019,7 +2992,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -3028,7 +3001,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -3037,7 +3010,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -3046,7 +3019,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -3055,7 +3028,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -3064,7 +3037,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -3073,7 +3046,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -3082,7 +3055,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -3091,7 +3064,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -3100,7 +3073,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -3109,7 +3082,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -3118,7 +3091,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -3127,7 +3100,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -3136,7 +3109,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -3145,7 +3118,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -3154,7 +3127,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -3163,7 +3136,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -3172,7 +3145,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -3181,7 +3154,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -3190,7 +3163,7 @@
       "detail": "The exact rule was not re-established by the approved scoped source check.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/ai-search",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -3199,7 +3172,7 @@
       "detail": "The exact rule was not re-established by the approved scoped source check.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/ai-search",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -3208,7 +3181,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -3217,7 +3190,7 @@
       "detail": "Current structured source did not establish every capability in the previous claim.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -3226,7 +3199,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -3235,7 +3208,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -3244,7 +3217,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -3253,7 +3226,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -3262,7 +3235,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -3271,7 +3244,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -3280,7 +3253,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -3289,7 +3262,7 @@
       "detail": "Current structured source did not establish every capability in the previous claim.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -3298,7 +3271,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -3307,7 +3280,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -3316,7 +3289,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -3325,7 +3298,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -3334,7 +3307,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -3343,7 +3316,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -3352,7 +3325,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -3361,7 +3334,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -3370,7 +3343,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -3379,7 +3352,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -3388,7 +3361,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -3397,7 +3370,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -3406,7 +3379,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -3415,7 +3388,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -3424,7 +3397,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "compatibility",
@@ -3433,7 +3406,7 @@
       "detail": "Availability is discoverable. The billing dimensions for this exact model version require separate evidence.",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "licensing",
@@ -3442,7 +3415,7 @@
       "detail": "The exact rule was not re-established by the approved scoped source check.",
       "source": "https://www.microsoft.com/en-gb/microsoft-365/enterprise/microsoft-365-plans-and-pricing",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "licensing",
@@ -3451,7 +3424,7 @@
       "detail": "The exact rule was not re-established by the approved scoped source check.",
       "source": "https://learn.microsoft.com/en-us/copilot/plan/copilot-license-options",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "licensing",
@@ -3460,7 +3433,7 @@
       "detail": "The exact rule was not re-established by the approved scoped source check.",
       "source": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-messages-management",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "licensing",
@@ -3469,7 +3442,7 @@
       "detail": "The exact rule was not re-established by the approved scoped source check.",
       "source": "https://www.microsoft.com/en-gb/security/business/siem-and-xdr/microsoft-defender-office-365",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "licensing",
@@ -3478,7 +3451,7 @@
       "detail": "The exact rule was not re-established by the approved scoped source check.",
       "source": "https://www.microsoft.com/en-gb/security/business/siem-and-xdr/microsoft-defender-cloud-apps",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "licensing",
@@ -3487,7 +3460,7 @@
       "detail": "The exact rule was not re-established by the approved scoped source check.",
       "source": "https://www.microsoft.com/en-gb/security/business/siem-and-xdr/microsoft-defender-cloud-apps",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "licensing",
@@ -3496,7 +3469,7 @@
       "detail": "The exact rule was not re-established by the approved scoped source check.",
       "source": "https://learn.microsoft.com/en-us/defender-xdr/prerequisites",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "licensing",
@@ -3505,7 +3478,7 @@
       "detail": "The exact rule was not re-established by the approved scoped source check.",
       "source": "https://www.microsoft.com/en-gb/security/microsoft-entra-pricing",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "licensing",
@@ -3514,7 +3487,7 @@
       "detail": "The exact rule was not re-established by the approved scoped source check.",
       "source": "https://www.microsoft.com/en-gb/security/microsoft-entra-pricing",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "licensing",
@@ -3523,7 +3496,7 @@
       "detail": "The exact rule was not re-established by the approved scoped source check.",
       "source": "https://www.microsoft.com/en-gb/security/microsoft-entra-pricing",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "licensing",
@@ -3532,7 +3505,7 @@
       "detail": "The exact rule was not re-established by the approved scoped source check.",
       "source": "https://www.microsoft.com/en-gb/security/microsoft-entra-pricing",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "licensing",
@@ -3541,7 +3514,7 @@
       "detail": "The exact rule was not re-established by the approved scoped source check.",
       "source": "https://www.microsoft.com/licensing/terms",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "group": "reservations",
@@ -3550,7 +3523,7 @@
       "detail": "The bounded Azure query returned no exact GBP reservation prices. Enter a customer quote for an eligible allocation.",
       "source": "https://prices.azure.com/api/retail/prices?api-version=2023-01-01-preview&currencyCode=%27GBP%27&%24filter=priceType+eq+%27Reservation%27+and+productName+eq+%27Azure+OpenAI%27",
       "firstSeen": "2026-11-19T12:08:05.001Z",
-      "occurrences": 2
+      "occurrences": 3
     }
   ],
   "expiring": [],
